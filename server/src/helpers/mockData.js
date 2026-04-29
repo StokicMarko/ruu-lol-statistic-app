@@ -2,18 +2,36 @@
 // Lets the desktop app run end-to-end without a Riot dev key.
 
 const CHAMPIONS = [
-  { id: 64, name: 'LeeSin' },
+  { id: 64,  name: 'LeeSin' },
   { id: 157, name: 'Yasuo' },
-  { id: 22, name: 'Ashe' },
+  { id: 22,  name: 'Ashe' },
   { id: 103, name: 'Ahri' },
-  { id: 61, name: 'Orianna' },
-  { id: 38, name: 'Kassadin' },
-  { id: 99, name: 'Lux' },
+  { id: 61,  name: 'Orianna' },
+  { id: 38,  name: 'Kassadin' },
+  { id: 99,  name: 'Lux' },
   { id: 412, name: 'Thresh' },
   { id: 122, name: 'Darius' },
   { id: 222, name: 'Jinx' },
-  { id: 41, name: 'Gangplank' },
+  { id: 41,  name: 'Gangplank' },
   { id: 875, name: 'Sett' },
+  { id: 11,  name: 'MasterYi' },
+  { id: 7,   name: 'LeBlanc' },
+  { id: 24,  name: 'Jax' },
+  { id: 53,  name: 'Blitzcrank' },
+  { id: 81,  name: 'Ezreal' },
+  { id: 92,  name: 'Riven' },
+  { id: 105, name: 'Fizz' },
+  { id: 114, name: 'Fiora' },
+  { id: 142, name: 'Zoe' },
+  { id: 145, name: 'Kaisa' },
+  { id: 200, name: 'BelVeth' },
+  { id: 201, name: 'Braum' },
+  { id: 245, name: 'Ekko' },
+  { id: 360, name: 'Samira' },
+  { id: 421, name: 'RekSai' },
+  { id: 555, name: 'Pyke' },
+  { id: 777, name: 'Yone' },
+  { id: 887, name: 'Gwen' },
 ];
 
 const QUEUES = [
@@ -43,30 +61,18 @@ function hashString(str) {
 }
 
 const MOCK_PROFILES = {
-  'ruu#euw': {
-    gameName: 'Ruu',
-    tagLine: 'EUW',
-    summonerLevel: 312,
-    profileIconId: 4568,
-    rankSolo: 'DIAMOND IV',
-    rankFlex: 'PLATINUM II',
-  },
-  'faker#kr1': {
-    gameName: 'Faker',
-    tagLine: 'KR1',
-    summonerLevel: 745,
-    profileIconId: 6,
-    rankSolo: 'CHALLENGER I',
-    rankFlex: 'UNRANKED',
-  },
-  'caps#euw': {
-    gameName: 'Caps',
-    tagLine: 'EUW',
-    summonerLevel: 521,
-    profileIconId: 4027,
-    rankSolo: 'CHALLENGER I',
-    rankFlex: 'UNRANKED',
-  },
+  'ruu#euw':       { gameName: 'Ruu',      tagLine: 'EUW', summonerLevel: 312, profileIconId: 4568, rankSolo: 'DIAMOND IV',     rankFlex: 'PLATINUM II' },
+  'faker#kr1':     { gameName: 'Faker',    tagLine: 'KR1', summonerLevel: 745, profileIconId: 6,    rankSolo: 'CHALLENGER I',   rankFlex: 'UNRANKED'    },
+  'caps#euw':      { gameName: 'Caps',     tagLine: 'EUW', summonerLevel: 521, profileIconId: 4027, rankSolo: 'CHALLENGER I',   rankFlex: 'UNRANKED'    },
+  'rekkles#euw':   { gameName: 'Rekkles',  tagLine: 'EUW', summonerLevel: 612, profileIconId: 4858, rankSolo: 'CHALLENGER I',   rankFlex: 'MASTER I'    },
+  'jankos#euw':    { gameName: 'Jankos',   tagLine: 'EUW', summonerLevel: 488, profileIconId: 1392, rankSolo: 'CHALLENGER I',   rankFlex: 'UNRANKED'    },
+  'perkz#euw':     { gameName: 'Perkz',    tagLine: 'EUW', summonerLevel: 561, profileIconId: 4843, rankSolo: 'GRANDMASTER I',  rankFlex: 'UNRANKED'    },
+  'doublelift#na1':{ gameName: 'Doublelift', tagLine: 'NA1', summonerLevel: 802, profileIconId: 1399, rankSolo: 'GRANDMASTER I', rankFlex: 'UNRANKED'   },
+  'bjergsen#na1':  { gameName: 'Bjergsen', tagLine: 'NA1', summonerLevel: 698, profileIconId: 4569, rankSolo: 'CHALLENGER I',   rankFlex: 'UNRANKED'    },
+  'showmaker#kr1': { gameName: 'ShowMaker', tagLine: 'KR1', summonerLevel: 521, profileIconId: 5350, rankSolo: 'CHALLENGER I',  rankFlex: 'UNRANKED'    },
+  'chovy#kr1':     { gameName: 'Chovy',    tagLine: 'KR1', summonerLevel: 487, profileIconId: 5588, rankSolo: 'CHALLENGER I',   rankFlex: 'UNRANKED'    },
+  'zeus#kr1':      { gameName: 'Zeus',     tagLine: 'KR1', summonerLevel: 415, profileIconId: 6201, rankSolo: 'CHALLENGER I',   rankFlex: 'UNRANKED'    },
+  'hans sama#euw': { gameName: 'Hans Sama', tagLine: 'EUW', summonerLevel: 532, profileIconId: 4915, rankSolo: 'CHALLENGER I',  rankFlex: 'DIAMOND I'   },
 };
 
 export function mockAccount(gameName, tagLine, platform) {

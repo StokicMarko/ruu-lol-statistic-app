@@ -26,4 +26,6 @@ export const api = {
     request(`/api/matches/by-puuid/${puuid}?platform=${platform}&count=${count}`),
   matchDetail: (matchId, platform) =>
     request(`/api/matches/${matchId}?platform=${platform}`),
+  statsOverview: (platform = 'euw1') =>
+    request(`/api/stats/overview?platform=${platform}`),
 };

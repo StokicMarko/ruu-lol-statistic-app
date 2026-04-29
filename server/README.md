@@ -25,9 +25,12 @@ Add a key from [developer.riotgames.com](https://developer.riotgames.com) to `.e
 | Method | Path | Description |
 | --- | --- | --- |
 | GET | `/api/health` | server status, mock-mode flag |
+| GET | `/api/stats/overview?platform=euw1` | server-wide aggregates for the home dashboard |
 | GET | `/api/summoner/:gameName/:tagLine?platform=euw1` | resolve a Riot ID to a summoner profile |
 | GET | `/api/matches/by-puuid/:puuid?platform=euw1&count=20` | recent matches for a player |
 | GET | `/api/matches/:matchId?platform=euw1` | full match detail |
+
+`stats/overview` returns realistic fabricated EUW numbers in mock mode (totals, 14-day match volume, top champions, queue and rank distributions, top-of-Challenger leaderboard). In live mode it falls back to counts of locally cached rows since aggregating real server-wide stats is out of scope for a personal API key.
 
 ## Cache
 

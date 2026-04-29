@@ -80,12 +80,13 @@ Cached summoners and matches land in `server/src/data/ruu.sqlite` — delete the
 
 All paths below are relative to `http://localhost:4000`. See [`server/README.md`](server/README.md) for details.
 
-| Method | Path                                                  | Description                            |
-| ------ | ----------------------------------------------------- | -------------------------------------- |
-| GET    | `/api/health`                                         | server status, mock-mode flag          |
-| GET    | `/api/summoner/:gameName/:tagLine?platform=euw1`      | resolve a Riot ID to a summoner        |
-| GET    | `/api/matches/by-puuid/:puuid?platform=euw1&count=20` | recent matches for a player            |
-| GET    | `/api/matches/:matchId?platform=euw1`                 | full match detail                      |
+| Method | Path                                                  | Description                                          |
+| ------ | ----------------------------------------------------- | ---------------------------------------------------- |
+| GET    | `/api/health`                                         | server status, mock-mode flag                        |
+| GET    | `/api/stats/overview?platform=euw1`                   | aggregates for the home dashboard (mock-only data)   |
+| GET    | `/api/summoner/:gameName/:tagLine?platform=euw1`      | resolve a Riot ID to a summoner                      |
+| GET    | `/api/matches/by-puuid/:puuid?platform=euw1&count=20` | recent matches for a player                          |
+| GET    | `/api/matches/:matchId?platform=euw1`                 | full match detail                                    |
 
 ## Roadmap
 

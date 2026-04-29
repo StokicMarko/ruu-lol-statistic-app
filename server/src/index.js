@@ -6,6 +6,7 @@ import { sequelize } from './models/index.js';
 import { healthRouter } from './routes/health.js';
 import { summonerRouter } from './routes/summoner.js';
 import { matchesRouter } from './routes/matches.js';
+import { statsRouter } from './routes/stats.js';
 import { errorHandler, notFound } from './middleware/errorHandler.js';
 
 const app = express();
@@ -17,6 +18,7 @@ app.use(morgan('dev'));
 app.use('/api/health', healthRouter);
 app.use('/api/summoner', summonerRouter);
 app.use('/api/matches', matchesRouter);
+app.use('/api/stats', statsRouter);
 
 app.use(notFound);
 app.use(errorHandler);
