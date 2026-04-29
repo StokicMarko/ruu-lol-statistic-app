@@ -1,0 +1,46 @@
+{
+  "name": "ruu",
+  "productName": "Ruu",
+  "version": "0.1.0",
+  "description": "Desktop client for League of Legends statistics — Electron-based, inspired by Blitz.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron-forge start",
+    "package": "electron-forge package",
+    "make": "electron-forge make",
+    "lint": "echo \"No linting configured\""
+  },
+  "keywords": [
+    "league-of-legends",
+    "electron",
+    "riot-api",
+    "blitz"
+  ],
+  "author": "mmark",
+  "license": "MIT",
+  "config": {
+    "forge": {
+      "packagerConfig": {
+        "name": "Ruu",
+        "icon": "assets/img/icon"
+      },
+      "makers": [
+        { "name": "@electron-forge/maker-squirrel", "config": { "name": "ruu" } },
+        { "name": "@electron-forge/maker-zip", "platforms": ["darwin"] },
+        { "name": "@electron-forge/maker-deb", "config": {} },
+        { "name": "@electron-forge/maker-rpm", "config": {} }
+      ]
+    }
+  },
+  "dependencies": {
+    "electron-squirrel-startup": "^1.0.1"
+  },
+  "devDependencies": {
+    "@electron-forge/cli": "^7.5.0",
+    "@electron-forge/maker-deb": "^7.5.0",
+    "@electron-forge/maker-rpm": "^7.5.0",
+    "@electron-forge/maker-squirrel": "^7.5.0",
+    "@electron-forge/maker-zip": "^7.5.0",
+    "electron": "^33.0.0"
+  }
+}
