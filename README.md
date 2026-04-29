@@ -6,6 +6,26 @@
   <em>Status: skeleton — UI works end-to-end on mock data; plug in a Riot API key to go live.</em>
 </p>
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/homepage.png" alt="EUW server overview dashboard with stat cards, match-volume line chart, queue donut, top champions bar list, rank distribution, and a Challenger leaderboard" width="100%" />
+  <br />
+  <em>Home — EUW server overview: 14-day match volume, queue and rank distributions, top champions, Challenger leaderboard.</em>
+</p>
+
+<p align="center">
+  <img src="docs/player_profile.png" alt="Summoner profile for Caps#EUW showing rank tiles and recent ranked match history with KDA, CS and vision score" width="100%" />
+  <br />
+  <em>Summoner profile — rank tiles plus recent matches with per-game KDA, CS and vision score.</em>
+</p>
+
+<p align="center">
+  <img src="docs/match_details.png" alt="Match detail view with both teams' rosters, KDA, CS and gold per player" width="100%" />
+  <br />
+  <em>Match detail — both teams side by side with KDA, CS and gold earned.</em>
+</p>
+
 ## Why this exists
 
 This started as a hobby project a few years ago and most of the original source was lost. The repository was rebuilt from scratch in 2026 around the surviving pieces — keeping the original Electron + Node + relational-DB architecture but on modern versions of everything.
